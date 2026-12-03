@@ -26,7 +26,7 @@ My view is simple. Most AI projects in the region don't fail because of the mode
 
 - **[Gulf Text-to-SQL Bench](https://github.com/usmanbilytica/arabic-text-to-sql-bench):** can an LLM turn the same business question into correct SQL when it's asked in English, Modern Standard Arabic or Gulf dialect? 30 questions × 3 variants over a Saudi public-sector database, scored by execution accuracy. Also on [Hugging Face](https://huggingface.co/datasets/usmanbilytica/gulf-text-to-sql-bench), and as a [Kaggle dataset](https://www.kaggle.com/datasets/usmanahmad/gulf-text-to-sql-bench-arabic-and-gulf-dialect) and [Kaggle Benchmarks task](https://www.kaggle.com/benchmarks/tasks/usmanahmad/gulf-text-to-sql). Contributions from Gulf Arabic speakers are welcome.
 - **[Awesome GCC Data & AI](https://github.com/usmanbilytica/awesome-gcc-data-ai):** a practical guide to building with data and AI in Saudi Arabia and the Gulf: open data portals, NDMO and PDPL rules, Arabic models, evaluation and tools.
-- **[gulf-pii-scanner](https://github.com/usmanbilytica/gulf-pii-scanner):** finds Saudi and UAE personal data (National ID, Iqama, Emirates ID, IBAN, mobile) in your tables with real check-digit validation, the first step of PDPL data classification. No dependencies, masked reports, Arabic-Indic digits supported.
+- **[gulf-pii-scanner](https://github.com/usmanbilytica/gulf-pii-scanner):** finds Saudi and UAE personal data (National ID, Iqama, Emirates ID, IBAN, mobile) in your tables with real check-digit validation, the first step of PDPL data classification. No dependencies, masked reports, Arabic-Indic digits supported. Also ships as a pre-commit hook and GitHub Action that block commits containing real IDs.
 
 <p align="center">
   <img src="assets/results.png" alt="Gulf Text-to-SQL Bench results: accuracy by model in English, MSA and Gulf dialect" width="100%"/>
@@ -36,7 +36,7 @@ My view is simple. Most AI projects in the region don't fail because of the mode
 
 ## Contributions
 
-I send fixes and additions to Arabic NLP and Text-to-SQL projects, with pull requests open on [PyArabic](https://github.com/linuxscout/pyarabic), TII's [Arabic LLM Benchmarks](https://github.com/tiiuae/Arabic-LLM-Benchmarks) list and [Awesome-Text2SQL](https://github.com/eosphoros-ai/Awesome-Text2SQL).
+I send fixes and additions to privacy, Arabic NLP and Text-to-SQL projects, including [Saudi and UAE ID recognizers for Microsoft Presidio](https://github.com/data-privacy-stack/presidio/pull/2588), and pull requests open on [PyArabic](https://github.com/linuxscout/pyarabic), TII's [Arabic LLM Benchmarks](https://github.com/tiiuae/Arabic-LLM-Benchmarks) list and [Awesome-Text2SQL](https://github.com/eosphoros-ai/Awesome-Text2SQL).
 
 ## Products and ventures
 
